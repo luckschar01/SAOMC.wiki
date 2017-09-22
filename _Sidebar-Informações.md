@@ -1,1 +1,1 @@
-([Twitter](https://Twitter.com/saomc_co/))
+[Twitter](https://Twitter.com/saomc_co/)
