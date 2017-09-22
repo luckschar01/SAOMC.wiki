@@ -1,1 +1,1 @@
-Informações
+(e.g., [GitHub](https://github.com/))
