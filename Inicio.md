@@ -1,1 +1,0 @@
-# Bem vindo a pagina da wiki do servidor SAOMC
