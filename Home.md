@@ -1,1 +1,1 @@
-Welcome to the SAOMC wiki!
+# Bem vindo a pagina da wiki do servidor SAOMC
