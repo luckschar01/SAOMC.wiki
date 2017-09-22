@@ -1,1 +1,1 @@
-..
+Informações
