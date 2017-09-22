@@ -1,1 +1,2 @@
-# Bem vindo a pagina da wiki do servidor SAOMC
+![](https://i.imgur.com/UuiKfrv.jpg)
+### _SAOMC_
