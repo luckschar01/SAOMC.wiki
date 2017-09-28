@@ -1,1 +1,3 @@
-Welcome to the SAOMC wiki!
+![](https://i.imgur.com/UuiKfrv.jpg)
+### _SAOMCO_  
+IP: SAOMC.CO
