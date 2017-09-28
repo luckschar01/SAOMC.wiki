@@ -1,2 +1,5 @@
-## Sword art Online
-saddsaas asdsasad asdas iuodhsai  idiusi iuih  ih iuh iudsh i usdhuidh siuhsuh ih iuhiuh uish uih s uih iush iuh iush iuhsdiuhisu hdiu hui hsuih iush 
+## COMECE A JOGAR AGORA
+Download Minecraft Original: https://goo.gl/sHsFeh  
+Download Minecraft Pirata: https://goo.gl/WLyKuj  
+Download do Discord:  https://goo.gl/F97rr9
+Download do Team Speak:  
